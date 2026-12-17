@@ -2,6 +2,9 @@
   "name": "com.slc.smartone",
   "version": "1.0.0",
   "main": "app.js",
+  "scripts": {
+    "test": "node --test --test-timeout=5000 test/*.test.js"
+  },
   "devDependencies": {
     "homey": "^2.25.1"
   },
